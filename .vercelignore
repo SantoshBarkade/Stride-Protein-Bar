@@ -1,0 +1,9 @@
+# Anchored to repo root so /deploy/**, /api/**, /vercel.json and /package.json are never excluded on Vercel
+/index.html
+/demo.html
+/assets/
+/.gitignore
+/README.md
+/*.log
+/.DS_Store
+/Thumbs.db

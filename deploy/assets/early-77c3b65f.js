@@ -1,0 +1,1 @@
+(()=>{'use strict';const d=document.documentElement;const off=()=>{removeEventListener('keydown',ek);removeEventListener('pointerdown',ep);};const ek=()=>{d.dataset.es='1';off();};const ep=()=>{d.dataset.es='1';off();};addEventListener('keydown',ek);addEventListener('pointerdown',ep,{passive:true});})();
