@@ -4,6 +4,10 @@
 /assets/
 /.gitignore
 /README.md
+/server.js
+/server.test.js
+/metadata.json
+/.env.example
 /*.log
 /.DS_Store
 /Thumbs.db
